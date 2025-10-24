@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action ="/server">
+        <p>simple example</p>
+        <input type="checkbox" id="age" name="age"/>
+        <label for="age"> I am 18+</label>
+        <button>Submit</button>
+    <div>
+    <hr>
+    <!--INCASE U GIVE DIFFERENT NAMES UNDER THE NAME BLOCK WE CAN SELECT MANY OPTIONS-->
+    <input type ="radio" name="fruit" id="apple" value="apple"/>
+    <label for="apple">apple</label>
+
+    <input type ="radio" name ="fruit" id="mango" value="mango"/>
+    <label for="fruit">Mango</label>
+
+    <input type="radio" name="fruit" id="banana" value="banana"/>
+    <label for="banana">Banana</label>
+    <button>submit</button>
+    </div>
+    <div>
+        <div>
+
+    <p>Choose your subjects</p>
+    <input type ="checkbox" name="subjects" id="TOC" value="TOC"/>
+    <label for="apple">TOC</label>
+
+    <input type ="checkbox" name ="subjects" id="DBMS" value="DBMS"/>
+    <label for="fruit">DBMS</label>
+
+    <input type="checkbox" name="subjects" id="IMSD" value="IMSD"/>
+    <label for="banana">IMSD</label>
+    <button>submit</button>
+    </div>
+      
+    <!--only difference in checkbox radio and selection is selction doesnt have value section-->
+    <hr>
+    <div>
+        <p>SELECTION</p>
+        <p>Choose your profession
+
+        <select name="Profession" id="profession"</p>
+            <option>Select your option</option>
+            <option value="student" selected>Student</option>
+            <!--To keep default option as student add"selected"-->
+            <option value="housewife">Home maker</option>
+            <option value="Lecturer">Lecturer</option>
+        </select>
+        <button>submit</button>
+    </div>
+
+    <div>
+      <input type="range" id ="vol" min="0" max="10" name="vol"/>
+      <label for="vol"> Rate Pragazzddd </label>
+      <button>submit</button>
+    </div>
+    <hr>
+
+    <div>
+        <label for="feedback">Provide feeback</label>
+        <textarea id="feedback"></textarea>
+    </div>
+    <hr>
+    </div>
+
+
+    </form>
+</body>
+</html>

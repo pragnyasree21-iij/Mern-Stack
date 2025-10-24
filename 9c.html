@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Page Validation</title>
+<script type="text/javascript">
+function validation() {
+  var nm = document.getElementById("name").value.trim();
+  var em = document.getElementById("email_id").value.trim();
+  var su = document.getElementById("phone").value.trim();
+
+  // Check all empty
+  if (nm === "" && em === "" && su === "") {
+    alert("Please enter all fields");
+    return false;
+  }
+
+  // Name checks
+  else if (nm === "") {
+    alert("Enter Name");
+    return false;
+  }
+  else if (nm.length < 6) {
+    alert("Name should be at least 6 characters");
+    return false;
+  }
+
+  // Email checks
+  else if (em === "") {
+    alert("Enter Email");
+    return false;
+  }
+  else if (!em.includes("@") || !em.includes(".")) {
+    alert("Enter valid Email ID");
+    return false;
+  }
+
+  // Phone number checks
+  else if (su === "") {
+    alert("Enter Phone Number");
+    return false;
+  }
+  else if (su.length !== 10 || isNaN(su)) {
+    alert("Phone number should be exactly 10 digits");
+    return false;
+  }
+
+  else {
+    return true;
+  }
+}
+</script>
+</head>
+<body>
+<form onsubmit="return validation()" action="registration_app.php" method="POST">
+  <table align="center">
+    <tr>
+      <td colspan="2"><h2>Contact Us</h2></td>
+    </tr>
+    <tr>
+      <td>Name</td>
+      <td><input type="text" name="name" id="name" /></td>
+    </tr>
+    <tr>
+      <td>Email ID</td>
+      <td><input type="text" name="email" id="email_id" /></td>
+    </tr>
+    <tr>
+      <td>Phone Number</td>
+      <td><input type="text" name="phone" id="phone" /></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>
+        <input type="submit" value="SUBMIT" />
+        <input type="reset" value="CLEAR" />
+      </td>
+    </tr>
+  </table>
+</form>
+</body>
+</html>

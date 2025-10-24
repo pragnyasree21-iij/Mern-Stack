@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fibandfac</title>
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: aliceblue;
+    color: black;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover {
+    background-color: antiquewhite;
+}
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+    color: black;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Fibonacci and Factorial</h2>
+        <input type="number" id="numberInput" placeholder="Enter a number" />
+        <div>
+            <button onclick="calculateFibonacci()">Calculate Fibonacci</button>
+            <button onclick="calculateFactorial()">Calculate Factorial</button>
+        </div>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        function calculateFibonacci() {
+            const num = parseInt(document.getElementById('numberInput').value);
+            if (isNaN(num) || num < 0) {
+                document.getElementById('result').innerText = 'Please enter a valid non-negative integer.';
+                return;
+            }
+            let a = 0, b = 1, fib;
+            if (num === 0) fib = 0;
+            else if (num === 1) fib = 1;
+            else {
+                for (let i = 2; i <= num; i++) {
+                    fib = a + b;
+                    a = b;
+                    b = fib;
+                }
+            }
+            document.getElementById('result').innerText = `Fibonacci(${num}) = ${fib}`;
+        }
+
+        function calculateFactorial() {
+            const num = parseInt(document.getElementById('numberInput').value);
+            if (isNaN(num) || num < 0) {
+                document.getElementById('result').innerText = 'Please enter a valid non-negative integer.';
+                return;
+            }
+            let fact = 1;
+            for (let i = 2; i <= num; i++) {
+                fact *= i;
+            }
+            document.getElementById('result').innerText = `Factorial(${num}) = ${fact}`;
+        }
+    </script>
+</body>
+</html>

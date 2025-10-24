@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navigation Bar</title>
+
+  <style>
+    /* General page setup */
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Navigation bar container */
+    .navbar {
+      background-color: purple;  /* matches the sample color */
+      overflow: hidden;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 40px;
+    }
+
+    /* Navigation links */
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 500;
+      transition: all 0.2s ease-in-out;
+    }
+
+    /* Hover effect: bold + underline */
+    .navbar a:hover {
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    /* Optional: center the demo content */
+    .content {
+      padding: 40px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <div class="navbar">
+    <a href="#">About</a>
+    <a href="#">Project details</a>
+    <a href="#">Skills</a>
+    <a href="#">Recommendations</a>
+  </div>
+
+  <!-- Optional content below -->
+  <div class="content">
+   
+  </div>
+
+</body>
+</html>

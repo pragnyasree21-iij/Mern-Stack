@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Icon Display</title>
+
+  <!-- Font Awesome for Home Icon -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <style>
+    /* ---------- General Page Styling ---------- */
+    body {
+      margin: 0;
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #333;
+    }
+
+    h1 {
+      color: #4a148c;
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #555;
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    /* ---------- Feedback Box Styling ---------- */
+    textarea {
+      width: 400px;
+      height: 120px;
+      font-size: 1rem;
+      padding: 10px;
+      border-radius: 10px;
+      border: 2px solid #9c27b0;
+      outline: none;
+      resize: none;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    textarea:focus {
+      border-color: #6a0080;
+      box-shadow: 0 0 10px rgba(156, 39, 176, 0.4);
+    }
+
+    /* ---------- Button Styling ---------- */
+    button {
+      background-color: #9c27b0;
+      color: white;
+      font-size: 1rem;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: background 0.3s ease, transform 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    button:hover {
+      background-color: #6a0080;
+      transform: translateY(-2px);
+    }
+
+    /* ---------- Floating Home Icon ---------- */
+    .home-icon {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: #9c27b0;
+      color: #fff;
+      border-radius: 50%;
+      width: 55px;
+      height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+      cursor: pointer;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .home-icon:hover {
+      background-color: #6a0080;
+      transform: scale(1.1);
+    }
+
+    /* Tooltip for better UI */
+    .home-icon::after {
+      content: "Home";
+      position: absolute;
+      bottom: 65px;
+      background: #6a0080;
+      color: #fff;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 4px;
+      opacity: 0;
+      transform: translateY(5px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      pointer-events: none;
+    }
+
+    .home-icon:hover::after {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Leave a Recommendation</h1>
+    <p>Your feedback helps us improve and grow better!</p>
+    
+    <!-- Feedback Text Box -->
+    <textarea placeholder="Write your feedback here..."></textarea>
+    
+    <!-- Submit Button -->
+    <br>
+    <button>Submit</button>
+  </main>
+
+  <!-- Floating Home Icon -->
+  <a href="#top" class="home-icon" title="Go to Home">
+    <i class="fa-solid fa-house"></i>
+  </a>
+</body>
+</html>

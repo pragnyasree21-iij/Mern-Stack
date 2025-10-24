@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+            text-align: center;
+        }
+        table {
+            border-collapse: collapse;
+            width: 95%;
+            margin: 20px auto;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        th, td {
+            border: 1px solid #bbb;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #a5d6a7; /* soft green */
+            font-weight: bold;
+            color: #1b5e20;
+        }
+        tr:nth-child(even) td {
+            background-color: #f0f4c3; /* pale yellow */
+        }
+        tr:nth-child(odd) td {
+            background-color: #ffffff;
+        }
+        .lunch {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            font-weight: bold;
+            background-color: #ffccbc; /* light peach */
+            color: #bf360c;
+        }
+        .holiday {
+            background-color: #ffcdd2; /* light red */
+            font-weight: bold;
+            color: #b71c1c;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color:#2e7d32;">Weekly Timetable</h1>
+    <table>
+        <tr>
+            <th>Day/Time</th>
+            <th>9.30 AM - 10.20 AM</th>
+            <th>10.20 AM - 11.10 AM</th>
+            <th>11.10 AM - 12.00 PM</th>
+            <th>12.00 PM - 12.50 PM</th>
+            <th>12.50 PM - 1.50 PM</th>
+            <th>1.50 PM - 2.40 PM</th>
+            <th>2.40 PM - 3.30 PM</th>
+            <th>3.30 PM - 4.20 PM</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td colspan="3">DBMS LAB</td>
+            <td>TOC</td>
+            <td rowspan="5" class="lunch">LUNCH</td>
+            <td colspan="2">DBMS LAB</td>
+            <td>DMS</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td colspan="2">DAP(P)</td>
+            <td colspan="2">PSA</td>
+            <td>ASE</td>
+            <td>CPP</td>
+            <td>FIP</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td colspan="2">CPP(P)</td>
+            <td>DBMS</td>
+            <td>DMS</td>
+            <td colspan="2">ISMD</td>
+            <td>TOC</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td>TOC</td>
+            <td>CPP</td>
+            <td>ASE</td>
+            <td>DMS</td>
+            <td colspan="3">CODING LAB</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td colspan="2">ISMD</td>
+            <td>ASE</td>
+            <td>DBMS</td>
+            <td colspan="2">CPP(P)</td>
+            <td>FIP</td>
+        </tr>
+        <tr>
+            <td>Saturday</td>
+            <td colspan="8" class="holiday">No Instruction Day</td>
+        </tr>
+    </table>
+</body>
+</html>

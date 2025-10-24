@@ -1,0 +1,19 @@
+<html>
+<body>
+<h1>HTML TABLE</H1>
+<table border="1">
+<table border="2">
+<table border="3">
+<tr>
+<th>s.no</th>
+<th>first name</th>
+<th>second name</th>
+</tr>
+<tr>
+<td>1</td>
+<td>Pragnya</td>
+<td>E</td>
+</tr>
+</table
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        table{
+            border: 1px;
+            border-color: rgb(1, 1, 21);
+        }
+    </style>
+</head>
+<body bgcolor="pink">
+   <h2 align="center">Student Registration Form</h2>
+   <form action="#" method="post">
+       <table border="1" align="center" cellpadding="10" cellspacing="0">
+        <tr>
+            <td><label for="fname">First name:</label></td>
+            <td><input type="text" name="fname" id="fname" required></td>
+        </tr>
+        <tr>
+            <td><label for="lname">Last name:</label></td>
+            <td><input type="text" name="lname" id="lname" required></td>
+        </tr>
+         <tr>
+            <td><label for="password">Password:</label></td>
+            <td><input type="password" name="password" id="password" required></td>
+        </tr>
+         <tr>
+            <td><label for="age">Age:</label></td>
+            <td><input type="number" name="age" id="age" min="0" max="100"></td>
+        </tr>
+        <tr>
+            <td><label for="dob">Date of Birth:</label></td>
+            <td><input type="date" name="dob" id="dob" min="0" max="100"></td>
+        </tr>
+        <tr>
+            <td>Gender:</td>
+            <td>
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+            </td>
+         </tr>
+         <tr>
+            <td>Languages Known:</td>
+            <td>
+                <input type="checkbox" id="english" name="language" value="English">
+                  <label for="english">English</label>
+                <input type="checkbox" id="telugu" name="language" value="Telugu">
+                  <label for="telugu">Telugu:</label>
+                <input type="checkbox" id="hindi" name="language" value="Hindi">
+                  <label for="hindi">Hindi:</label>
+            </td>
+         </tr>
+         <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="Submit">
+
+                <input type="reset" value="Reset">
+            </td>
+         </tr>
+        
+       </table>
+       
+        
+   </form>
+   
+</body>
+</html>

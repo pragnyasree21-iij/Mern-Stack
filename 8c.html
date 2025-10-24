@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Print 1 to 10 Numbers Using Loops</title>
+<script>
+function showNumbers() 
+{
+    let output = "";
+
+    
+    output += "<h3>Using For Loop:</h3>";
+    for (let i = 1; i <= 10; i++) 
+    {
+        output += i + " ";
+    }
+
+    
+    output += "<h3>Using While Loop:</h3>";
+    let j = 1;
+    while (j <= 10) 
+    {
+        output += j + " ";
+        j++;
+    }
+
+    
+    output += "<h3>Using Do-While Loop:</h3>";
+    let k = 1;
+    do {
+        output += k + " ";
+        k++;
+    } while (k <= 10);
+
+    
+    alert("Check the webpage for numbers printed using for, while, and do-while loops!");
+
+    // Display result on webpage
+    document.getElementById("output").innerHTML = output;
+}
+</script>
+</head>
+<body onload="showNumbers()">
+<div id="output" style="text-align:center;margin-top:20px;font-family:Arial;"></div>
+</body>
+</html>

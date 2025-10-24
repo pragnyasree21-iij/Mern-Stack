@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <title>HTML5 Semantic Elements Demo</title>
+     <style>
+         body {
+              font-family: Arial, sans-serif;
+              margin: 0;
+              background-color: #f5f5f5;
+         }
+         header, nav, footer {
+             background-color: #333;
+             color: white;
+             padding: 1em;
+         }
+         nav a {
+             color: white;
+             margin: 0 15px;
+             text-decoration: none;
+             font-weight: bold;
+         }
+         nav a:hover {
+             text-decoration: underline;
+         }
+         main {
+             display: flex;
+             padding: 20px;
+             gap: 20px;
+         }
+         article {
+             flex: 3;
+             padding: 20px;
+             background-color: #ffffff;
+             border-radius: 8px;
+             box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+         }
+         aside {
+             flex: 1;
+             padding: 20px;
+             background-color: #fafafa;
+             border-radius: 8px;
+             box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+         }
+         figure {
+             margin: 20px 0;
+             text-align: center;
+         } 
+         figure img {
+             max-width: 100%;
+             height: auto;
+             border-radius: 6px;
+             box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+         }
+         figcaption {
+             font-style: italic;
+             font-size: 0.9em;
+             margin-top: 5px;
+             color: #555;
+         }
+         footer {
+             text-align: center;
+             margin-top: 20px;
+         }
+     </style>
+</head>
+<body>
+ <header>
+       <h1>My Blog Website</h1>
+ </header>
+
+ <nav>
+     <a href="home.html">Home</a>
+     <a href="#">Articles</a>
+     <a href="#">Gallery</a>
+     <a href="#">Contact</a>
+ </nav>
+
+ <main>
+    <article>
+          <h2>Understanding HTML5 Semantic Tags</h2>
+          <p><strong>HTML5</strong> introduced semantic elements that make your code more readable and accessible.</p>
+          
+          <figure>
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX0m6vRKrkXtc80Ch107t5MSVGnAwJ79viOQ&s" alt="HTML5 layout illustration">
+              <figcaption>Figure: Illustration of HTML5 layout</figcaption>
+          </figure>
+
+          <section>
+               <h3>Why Use Semantic Tags?</h3>
+               <p>Semantic tags help search engines and screen readers understand the structure of your webpage. They make your code more meaningful and maintainable.</p>
+          </section>
+    </article>
+
+    <aside>
+         <h3>Related Posts</h3>
+         <ul>
+             <li><a href="#">Introduction to HTML</a></li>
+             <li><a href="#">CSS Basics</a></li>
+             <li><a href="#">JavaScript for Beginners</a></li>
+         </ul>
+    </aside>
+ </main>
+
+ <footer>
+       <p>&copy; 2025 My Blog. All rights reserved.</p>
+ </footer>
+</body>
+</html>

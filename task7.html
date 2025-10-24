@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recommendations</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    padding: 20px;
+  }
+
+  h1 {
+    text-align: center;
+    color: #333;
+  }
+
+  .recommendations-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+  }
+
+  .recommendation {
+    background-color: #ffffff;
+    border-left: 6px solid #4CAF50;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+  }
+
+  .recommendation:hover {
+    transform: scale(1.02);
+  }
+
+  .recommendation h3 {
+    margin: 0 0 10px 0;
+    color: #4CAF50;
+  }
+
+  .recommendation p {
+    margin: 5px 0;
+    color: #555;
+    line-height: 1.5;
+  }
+
+  .recommendation .author {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  /* Form Styling */
+  .new-rec-form {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .new-rec-form input, .new-rec-form textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .new-rec-form button {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  .new-rec-form button:hover {
+    background-color: #45a049;
+  }
+</style>
+</head>
+<body>
+
+<h1>Recommendations</h1>
+
+<div class="recommendations-container" id="recommendationsContainer">
+  <div class="recommendation">
+    <h3>Excellent Work!</h3>
+    <p>Pragnya consistently delivers high-quality work and meets deadlines effectively. She is very detail-oriented and creative.</p>
+    <div class="author">— John Doe, Project Manager</div>
+  </div>
+
+  <div class="recommendation">
+    <h3>Highly Skilled</h3>
+    <p>Her ability to solve complex problems and adapt to new technologies is outstanding. A true asset to any team.</p>
+    <div class="author">— Jane Smith, Team Lead</div>
+  </div>
+
+  <div class="recommendation">
+    <h3>Professional & Reliable</h3>
+    <p>Pragnya is professional, dependable, and communicates effectively. She brings both enthusiasm and expertise to her projects.</p>
+    <div class="author">— Michael Lee, Senior Developer</div>
+  </div>
+</div>
+
+<!-- Form to add new recommendation -->
+<div class="new-rec-form">
+  <input type="text" id="recTitle" placeholder="Recommendation Title">
+  <textarea id="recText" placeholder="Recommendation Text" rows="3"></textarea>
+  <input type="text" id="recAuthor" placeholder="Author Name">
+  <button onclick="addRecommendation()">Add Recommendation</button>
+</div>
+
+<script>
+function addRecommendation() {
+  const title = document.getElementById('recTitle').value;
+  const text = document.getElementById('recText').value;
+  const author = document.getElementById('recAuthor').value;
+
+  if (!title || !text || !author) {
+    alert('Please fill all fields!');
+    return;
+  }
+
+  const container = document.getElementById('recommendationsContainer');
+
+  const newRec = document.createElement('div');
+  newRec.classList.add('recommendation');
+  newRec.innerHTML = `
+    <h3>${title}</h3>
+    <p>${text}</p>
+    <div class="author">— ${author}</div>
+  `;
+
+  container.appendChild(newRec);
+
+  // Clear the form
+  document.getElementById('recTitle').value = '';
+  document.getElementById('recText').value = '';
+  document.getElementById('recAuthor').value = '';
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thumbnai Image gallery</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .gallery{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .gallery a img{
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        .gallery a img:hover{
+            transform: scale(1.1);
+            border-color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>My image Gallery</h1>
+    <p>Click on a Thumbnai to view the full-sized image</p>
+
+    <div
+        class="gallery">
+        <a href="" target="blank">
+        <img src="c:\Users\Lenovo\OneDrive\Pictures\siri saree.jpg" alt="Image 1">
+        </a>
+        <a href="" target="blank">
+        <img src="c:\Users\Lenovo\OneDrive\Pictures\Profile 222.jpg" alt="Image 2">
+        </a>
+        <a href="" target="blank">
+        <img src="c:\Users\Lenovo\OneDrive\Pictures\sus.jpg" alt="Image 3">
+        </a>
+        
+    </div>
+</body>
+</html>

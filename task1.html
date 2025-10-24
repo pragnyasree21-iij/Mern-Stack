@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Page</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Header styling */
+    header {
+      background-color: purple;   /* Matches rubric color */
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 50px;
+    }
+
+    /* Name on left side */
+    .name {
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* Navigation links on right */
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 30px;
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Main content area to show other fields visible */
+    .content {
+      padding: 40px 60px;
+      font-size: 18px;
+    }
+
+    .content p {
+      margin: 10px 0;
+    }
+
+    .sample {
+      position: absolute;
+      top: 80px;
+      right: 100px;
+      font-size: 48px;
+      color: rgba(255, 255, 255, 0.3);
+      font-weight: bold;
+      transform: rotate(-20deg);
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header section -->
+  <header>
+    <!-- Replace YOUR NAME HERE with your actual name -->
+    <div class="name">Pragnya Sree Edupuganti</div>
+
+    <!-- Right-side navigation -->
+    <nav>
+      <a href="#">About Me</a>
+      <a href="#">Skills</a>
+      <a href="#">Projects</a>
+      <a href="#">Recommendations</a>
+    </nav>
+  </header>
+
+  <!-- Optional watermark like SAMPLE -->
+  <div class="sample">SAMPLE</div>
+
+  <!-- Content area (fields visible) -->
+  <div class="content">
+    <p><strong>Email:</strong> pragnya@example.com</p>
+    <p><strong>Phone:</strong> +91 98765 43210</p>
+    <p><strong>Education:</strong> B.Tech - Computer Science</p>
+    <p><strong>Experience:</strong> Front-End Developer Intern</p>
+  </div>
+</body>
+</html>
